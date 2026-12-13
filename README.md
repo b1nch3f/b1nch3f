@@ -39,11 +39,3 @@ Most AI agents work in a demo and break in production. I fix that, and prove it 
 ### 🧰 Focus areas
 
 `AI Agents` · `LLM Evaluations` · `RAG` · `Self-hosted LLM Serving` · `MCP` · `AI Security` · `AWS` · `Python`
-
----
-
-### 📫 Contact
-
-- 🌐 Website: [sangramkesariray.com](https://sangramkesariray.com)
-- 💼 LinkedIn: [[linkedin.com/in/sangramkesariray](https://www.linkedin.com/in/sangramkesariray/)](https://www.linkedin.com/in/sangramkesariray/)
-- ✉️ Email: hello@sangramkesariray.com
