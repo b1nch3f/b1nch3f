@@ -6,7 +6,7 @@ Most AI agents work in a demo and break in production. I fix that, and prove it 
 
 13+ years in AI and security (ex-**Calix**, ex-**Trend Micro**). I help B2B AI teams build agents, prove they work with evaluations, cut LLM costs, and secure tool access.
 
-📩 **Open to remote contract and fractional work:** [sangramkesariray.com](https://sangramkesariray.com)
+📩 **Open to remote contract & fractional work:** [sangramkesariray.com](https://sangramkesariray.com)
 
 ---
 
@@ -33,6 +33,8 @@ Most AI agents work in a demo and break in production. I fix that, and prove it 
 - **Fractional Head of AI**: AI strategy and hands-on technical leadership for your team
 - **2-week Agent Audit**: find where your agent fails, measure it, and get a plan to fix it
 - **Agent builds**: production agents with evaluations built in from day one
+
+👉 [Book a call](https://sangramkesariray.com) or email hello@sangramkesariray.com
 
 ---
 
